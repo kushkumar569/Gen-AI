@@ -1,0 +1,31 @@
+,id,node_id,url,name,color,default,description
+0,76811,MDU6TGFiZWw3NjgxMQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Bug,Bug,e10c02,False,
+1,76812,MDU6TGFiZWw3NjgxMg==,https://api.github.com/repos/pandas-dev/pandas/labels/Enhancement,Enhancement,4E9A06,False,
+2,127681,MDU6TGFiZWwxMjc2ODE=,https://api.github.com/repos/pandas-dev/pandas/labels/Refactor,Refactor,FCE94F,False,Internal refactoring of code
+3,129350,MDU6TGFiZWwxMjkzNTA=,https://api.github.com/repos/pandas-dev/pandas/labels/Build,Build,75507B,False,Library building on various platforms
+4,134699,MDU6TGFiZWwxMzQ2OTk=,https://api.github.com/repos/pandas-dev/pandas/labels/Docs,Docs,3465A4,False,
+5,211840,MDU6TGFiZWwyMTE4NDA=,https://api.github.com/repos/pandas-dev/pandas/labels/Datetime,Datetime,AFEEEE,False,Datetime data dtype
+6,233160,MDU6TGFiZWwyMzMxNjA=,https://api.github.com/repos/pandas-dev/pandas/labels/Groupby,Groupby,729FCF,False,
+7,2301354,MDU6TGFiZWwyMzAxMzU0,https://api.github.com/repos/pandas-dev/pandas/labels/IO%20Data,IO Data,06909A,False,IO issues that don't fit into a more specific label
+8,2413328,MDU6TGFiZWwyNDEzMzI4,https://api.github.com/repos/pandas-dev/pandas/labels/Visualization,Visualization,8AE234,False,plotting
+9,2822098,MDU6TGFiZWwyODIyMDk4,https://api.github.com/repos/pandas-dev/pandas/labels/Indexing,Indexing,0b02e1,False,"Related to indexing on series/frames, not to indexes themselves"
+10,2822342,MDU6TGFiZWwyODIyMzQy,https://api.github.com/repos/pandas-dev/pandas/labels/Missing-data,Missing-data,d7e102,False,"np.nan, pd.NaT, pd.NA, dropna, isnull, interpolate"
+11,8935311,MDU6TGFiZWw4OTM1MzEx,https://api.github.com/repos/pandas-dev/pandas/labels/Performance,Performance,a10c02,False,Memory or execution speed performance
+12,13098779,MDU6TGFiZWwxMzA5ODc3OQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Reshaping,Reshaping,02d7e1,False,"Concat, Merge/Join, Stack/Unstack, Explode"
+13,31404521,MDU6TGFiZWwzMTQwNDUyMQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Dtype%20Conversions,Dtype Conversions,e102d8,False,Unexpected or buggy dtype conversions
+14,32933285,MDU6TGFiZWwzMjkzMzI4NQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Admin,Admin,DDDDDD,False,Administrative tasks related to the pandas project
+15,35818298,MDU6TGFiZWwzNTgxODI5OA==,https://api.github.com/repos/pandas-dev/pandas/labels/API%20Design,API Design,AD7FA8,False,
+16,42670965,MDU6TGFiZWw0MjY3MDk2NQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Error%20Reporting,Error Reporting,ffa0ff,False,Incorrect or improved errors from pandas
+17,47223669,MDU6TGFiZWw0NzIyMzY2OQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Numeric%20Operations,Numeric Operations,006b75,False,"Arithmetic, Comparison, and Logical operations"
+18,47229171,MDU6TGFiZWw0NzIyOTE3MQ==,https://api.github.com/repos/pandas-dev/pandas/labels/IO%20CSV,IO CSV,5319e7,False,"read_csv, to_csv"
+19,47232590,MDU6TGFiZWw0NzIzMjU5MA==,https://api.github.com/repos/pandas-dev/pandas/labels/IO%20SQL,IO SQL,5319e7,False,"to_sql, read_sql, read_sql_query"
+20,48070600,MDU6TGFiZWw0ODA3MDYwMA==,https://api.github.com/repos/pandas-dev/pandas/labels/CI,CI,a2bca7,False,Continuous Integration
+21,49094459,MDU6TGFiZWw0OTA5NDQ1OQ==,https://api.github.com/repos/pandas-dev/pandas/labels/Internals,Internals,fbca04,False,Related to non-user accessible pandas implementation
+22,49597148,MDU6TGFiZWw0OTU5NzE0OA==,https://api.github.com/repos/pandas-dev/pandas/labels/Timedelta,Timedelta,5319e7,False,Timedelta data type
+23,53181044,MDU6TGFiZWw1MzE4MTA0NA==,https://api.github.com/repos/pandas-dev/pandas/labels/Frequency,Frequency,0052cc,False,DateOffsets
+24,57186974,MDU6TGFiZWw1NzE4Njk3NA==,https://api.github.com/repos/pandas-dev/pandas/labels/Windows,Windows,fbca04,False,Windows OS
+25,57296398,MDU6TGFiZWw1NzI5NjM5OA==,https://api.github.com/repos/pandas-dev/pandas/labels/Algos,Algos,eb6420,False,"Non-arithmetic algos: value_counts, factorize, sorting, isin, clip, shift, diff"
+26,60458168,MDU6TGFiZWw2MDQ1ODE2OA==,https://api.github.com/repos/pandas-dev/pandas/labels/Timezones,Timezones,5319e7,False,Timezone data dtype
+27,60635328,MDU6TGFiZWw2MDYzNTMyOA==,https://api.github.com/repos/pandas-dev/pandas/labels/Period,Period,eb6420,False,Period data type
+28,71268330,MDU6TGFiZWw3MTI2ODMzMA==,https://api.github.com/repos/pandas-dev/pandas/labels/MultiIndex,MultiIndex,207de5,False,
+29,78527356,MDU6TGFiZWw3ODUyNzM1Ng==,https://api.github.com/repos/pandas-dev/pandas/labels/Categorical,Categorical,e11d21,False,Categorical Data Type

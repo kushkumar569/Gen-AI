@@ -1,0 +1,16 @@
+Shift + Enter  -> Execute the cell and move on to next cell block
+Ctrl + Enter  -> Execute the cell and focus is going ti be in the cell block
+Esc + M  -> Convert code block to Markdown block
+Esc + Y  -> Convert Markdown block to code block
+Esc + dd  -> To delete a cell block
+Shift + down arrow  -> Select the cell blocks
+
+<br>  -> break and jump to next line
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+
+By using Kernal we have options to reset kernal and reset kernal and remove output.
